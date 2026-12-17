@@ -1,0 +1,11 @@
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix auth:  <http://cornell.edu> .
+@prefix role:  <http://cornell.edu> .
+@prefix vitro: <http://cornell.edu> .
+
+role:sparqlReader
+    a auth:PermissionSet ;
+    rdfs:label "SPARQL API Reader" ;
+    vitro:descriptionAnnot "Read-only access to the /api/sparqlQuery endpoint without site administration rights." ;
+    auth:hasPermission <java:edu.cornell.mannlib.vitro.webapp.auth.permissions.SimplePermission#UseSparqlQueryApi> .
